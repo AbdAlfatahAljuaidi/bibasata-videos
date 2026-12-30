@@ -1,0 +1,20 @@
+SH=dict(
+n=dict(title=('تبدأ كل شيء','ولا تكمل شيئاً؟'),cut=[('hook',),('rocket',),('chain',),('end',2,3)],bg=('#ff8a50','#c02a5a','#3a0a3a')),
+a=dict(title=('كلمة جارحة','تساوي مئة جميلة!'),cut=[('hook',),('night',),('title',),('glue',),('replay',),('end',1,2)],bg=('#ff6b7a','#a8204a','#2a0828')),
+b=dict(title=('لماذا تقول نعم','وأنت تريد لا؟'),cut=[('hook',),('fear',),('cake',),('polite',1,1),('end',0,1)],bg=('#ffb030','#d0501c','#4a1018')),
+c=dict(title=('لماذا مرّت السنة','بهذه السرعة؟'),cut=[('hook',),('kid',),('album',),('copy',),('end',0,2)],bg=('#4aa8ff','#2a4ac0','#120a45')),
+d=dict(title=('أنت بعد سنة','يطرق بابك!'),cut=[('hook',),('scan',),('alien',None,None,(1860,960)),('bill',),('end',)],bg=('#ffb02c','#8a3a9a','#1c0f48')),
+e=dict(title=('لماذا فتحت','هاتفك أصلاً؟'),cut=[('hook',),('box',),('chase',),('study',),('mind',),('end',1,2)],bg=('#ff6bc0','#8a1f9a','#1c0a40')),
+f=dict(title=('قلبك يدق؟','لا تهدأ!'),cut=[('hook',),('same',),('study',),('result',),('end',1,2)],bg=('#ff5a6a','#a0143c','#2a081c')),
+g=dict(title=('تحب الجلوس','وحدك؟'),cut=[('hook',),('label',),('battery',),('study',),('end',)],bg=('#4ad0c0','#1f6a9a','#0c1a48')),
+h=dict(title=('حياتهم أجمل','من حياتك؟'),cut=[('hook',),('behind',),('brain',),('village',),('end',)],bg=('#9a7aff','#4a2ac0','#150a45')),
+i=dict(title=('لماذا تنسى','ما درسته؟'),cut=[('hook',),('bucket',),('trick',),('study',),('end',1,2)],bg=('#6ad05a','#1f7a5a','#0a2a30')),
+j=dict(title=('أفضل أفكارك','وأنت تستحم!'),cut=[('hook',),('magic',),('light',),('phone',),('end',)],bg=('#5ad0ff','#1f6ac0','#0a1a48')),
+)
+SH.update(
+v08=dict(title=('لماذا دخلت','الغرفة أصلاً؟'),cut=[('hook',),('normal',),('film',),('study',),('back',),('end',1,2)],bg=('#ffb040','#b0402c','#2a0c28')),
+v09=dict(title=('أغنية عالقة','في رأسك؟'),cut=[('hook',),('worm',),('why',),('study',),('gum',),('end',1,2)],bg=('#6ad05a','#1f7a5a','#0a2a30')),
+v10=dict(title=('ساعة كاملة','لتختار فيلماً!'),cut=[('hook',),('many',),('study',),('six',),('end',)],bg=('#ff6bb0','#8a1f7a','#1c0a40')),
+v11=dict(title=('أتحداك','ألا تتثاءب!'),cut=[('hook',),('word',),('mirror',),('study',),('end',1,2)],bg=('#8a7aff','#3a2ac0','#120a45')),
+v12=dict(title=('لماذا تكره','صوتك المسجّل؟'),cut=[('hook',),('two',),('deep',),('them',),('end',)],bg=('#ff8a50','#b02a4a','#2a0a30')),
+v13=dict(title=('قرأ رسالتك','ولم يرد!'),cut=[('hook',),('film',),('truth',),('why',),('end',)],bg=('#4ad0a0','#1f6a8a','#0c1a40')))
