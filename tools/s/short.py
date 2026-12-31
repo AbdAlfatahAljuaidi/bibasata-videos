@@ -69,7 +69,7 @@ def capimg(ws,hi):
 def blend(dst,im):
     al=im[...,3:].astype(np.uint16); dst[...,:3]=np.minimum(255,im[...,:3]+((dst[...,:3].astype(np.uint16)*(255-al)+127)//255)).astype(np.uint8)
 end_s=surf(VW,130)
-def e_(): R(110,14,860,100,'#ff3b4e',7,50,sh=(-10,-8)); TX('الفيديو الكامل على القناة',540,60,66,WH,WH,'L',0)
+def e_(): R(110,14,860,100,'#ff3b4e',7,50,sh=(-10,-8)); TX('اشترك: فكرة جديدة كل يوم' if K_[0]=='v' and K_[1:]>='18' else 'الفيديو الكامل على القناة',540,60,66,WH,WH,'L',0)
 onc(end_s,e_); ENDP=arr(end_s).copy()
 def comp(k,i,done):
     n,f0,f1,w,cx,a,b=segs[k]; fr=frame(n,i,False) if K_!='n' else frame(n,i,False); o=BASE.copy(); t=i/30

@@ -23,3 +23,14 @@ v14=dict(title=('تتكلم مع نفسك؟','هذا ذكاء!'),cut=[('hook',),
 v15=dict(title=('21 يوماً للعادة؟','كذبوا عليك!'),cut=[('hook',),('myth',),('study',),('path',),('miss',),('end',1,2)],bg=('#6ad05a','#1f7a5a','#0a2a30')),
 v16=dict(title=('لماذا تضحك','والمدير غاضب؟'),cut=[('hook',),('why',),('pot',),('study',),('sorry',),('end',1,2)],bg=('#ff6b7a','#a8204a','#2a0828')),
 v17=dict(title=('أجمل كرسي','بثلاث أرجل!'),cut=[('hook',),('why',),('study',),('cond',),('end',)],bg=('#f0a040','#8a4a2a','#24100c')))
+SH.update(
+v18=dict(title=('دقيقة انتظار', 'تساوي ساعة!'),cut=[('hook',), ('brain',), ('story',), ('result',), ('end', 1, 2)],bg=('#4aa0f0', '#2a4ab0', '#100e40')),
+v19=dict(title=('شخص غيّر حياتك', 'ولم تشكره!'),cut=[('hook',), ('why',), ('study',), ('both',), ('end', 1, 2)],bg=('#ff7ab0', '#a0206a', '#280a30')),
+v20=dict(title=('غريب بجانبك؟', 'لا تتكلم!'),cut=[('hook',), ('fear',), ('study',), ('why',), ('end', 1, 2)],bg=('#35c0a8', '#1a5a8a', '#0c1c40')),
+v21=dict(title=('حكمت عليه', 'بنظرة واحدة!'),cut=[('hook',), ('fast',), ('study',), ('wrong',), ('end', 1, 2)],bg=('#7a90f0', '#3a3a9a', '#100c38')),
+v22=dict(title=('لماذا لا يكفيك', 'أي شيء؟'),cut=[('hook',), ('run',), ('study',), ('why',), ('end',)],bg=('#ffb040', '#b0503c', '#2c0c28')),
+v23=dict(title=('الجميع مخطئ', 'فلماذا توافقهم؟'),cut=[('hook',), ('study',), ('why',), ('one',), ('end', 1, 2)],bg=('#9a7aff', '#4a2ac0', '#150a45')),
+v24=dict(title=('كذبة صدّقتها', 'طول عمرك!'),cut=[('hook',), ('ex',), ('study',), ('why',), ('end', 1, 2)],bg=('#ff6a6a', '#9a1a4a', '#200828')),
+v25=dict(title=('رأسك متعب؟', 'تحتاج إلى شجرة!'),cut=[('hook',), ('city',), ('tree',), ('study',), ('end', 1, 2)],bg=('#7ad45a', '#2a7a5a', '#0c2a34')),
+v26=dict(title=('واحد يعمل', 'وأربعة يتفرجون!'),cut=[('hook',), ('rope',), ('why',), ('clap',), ('end', 1, 2)],bg=('#ffa84a', '#a0403c', '#2c0c28')),
+v27=dict(title=('خمس دقائق', 'وأكون جاهزاً!'),cut=[('hook',), ('why',), ('study',), ('end',)],bg=('#ff8a4a', '#b02a4a', '#26082a')))
