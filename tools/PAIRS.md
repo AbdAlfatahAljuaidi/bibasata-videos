@@ -11,3 +11,7 @@
 6/1 2vLzH0DxUiM ← pcXM1BtSFHY
 7/1 7fYWsZrJUeQ ← yn4cTUNl3Ls
 8/1 __s033eRJ_g ← 2hWZ7VCqgJg
+
+
+## قاعدة من 1/1/2027
+الطويل 6-8 دقائق فقط. جاهز طويل: v09 v10 v11 v12. ملفات vNN-long.mp4 من v13 وطالع نسخ قديمة قصيرة: ممنوع رفعها قبل إعادة عملها. كل فيديو: نص LNN في scripts3.py، lNN/sc.py، lNN/cues.py، pv.sh، chain.sh lNN، ship.sh NN، long_meta.json.
