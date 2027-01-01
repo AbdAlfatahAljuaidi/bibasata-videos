@@ -34,3 +34,14 @@ v24=dict(title=('كذبة صدّقتها', 'طول عمرك!'),cut=[('hook',), (
 v25=dict(title=('رأسك متعب؟', 'تحتاج إلى شجرة!'),cut=[('hook',), ('city',), ('tree',), ('study',), ('end', 1, 2)],bg=('#7ad45a', '#2a7a5a', '#0c2a34')),
 v26=dict(title=('واحد يعمل', 'وأربعة يتفرجون!'),cut=[('hook',), ('rope',), ('why',), ('clap',), ('end', 1, 2)],bg=('#ffa84a', '#a0403c', '#2c0c28')),
 v27=dict(title=('خمس دقائق', 'وأكون جاهزاً!'),cut=[('hook',), ('why',), ('study',), ('end',)],bg=('#ff8a4a', '#b02a4a', '#26082a')))
+SH.update(
+v28=dict(title=('آخر قطعة!', 'لا تصدّقها!'),cut=[('hook',), ('study',), ('why',), ('fear',), ('end', 1, 2)],bg=('#35d0b8', '#1a6a9a', '#0a2040')),
+v29=dict(title=('ليتني', 'جرّبت!'),cut=[('hook',), ('study',), ('fail',), ('never',), ('end', 1, 2)],bg=('#7a9af8', '#3a3ab0', '#120c40')),
+v30=dict(title=('نجحت!', 'لكنه حظ؟!'),cut=[('hook',), ('name',), ('study',), ('why',), ('end', 1, 2)],bg=('#ffc040', '#a85a2a', '#2a1408')),
+v31=dict(title=('مرّ شهر', 'ولم أنجز شيئاً؟'),cut=[('hook',), ('blind',), ('study',), ('one',), ('end', 1, 2)],bg=('#ff8ac0', '#9a3a8a', '#280a34')),
+v32=dict(title=('دغدغ نفسك!', 'أتحداك!'),cut=[('hook',), ('friend',), ('why',), ('study',), ('end', 1, 2)],bg=('#ff8ad8', '#9a3ab0', '#2a0a40')),
+v33=dict(title=('أمك تناديك', 'باسم أخيك؟'),cut=[('hook',), ('no',), ('box',), ('study',), ('end', 1, 2)],bg=('#ffa85a', '#c84a5a', '#38102c')),
+v34=dict(title=('لست غاضباً', 'أنت جائع!'),cut=[('hook',), ('why',), ('study',), ('end', 1, 2)],bg=('#ff8a4a', '#c03038', '#380a18')),
+v35=dict(title=('رائحة واحدة', 'أعادتك طفلاً!'),cut=[('hook',), ('why',), ('study',), ('end', 1, 2)],bg=('#ffb85a', '#b05a33', '#30140c')),
+v36=dict(title=('غوريلا أمامهم', 'ولم يروها!'),cut=[('hook',), ('study',), ('half',), ('why',), ('end', 1, 2)],bg=('#4ad8a0', '#1a6a8a', '#0a1c40')),
+v37=dict(title=('ترسم في الحصة؟', 'لست كسولاً!'),cut=[('hook',), ('study',), ('why',), ('end', 1, 2)],bg=('#7aaaff', '#4a4ac8', '#141048')))
