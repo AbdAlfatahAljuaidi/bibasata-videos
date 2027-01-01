@@ -1,4 +1,4 @@
-import numpy as np, soundfile as sf, json; import sys,scripts; S=getattr(scripts,sys.argv[1]); PK=.9
+import numpy as np, soundfile as sf, json; import sys,scripts; S=getattr(scripts,sys.argv[1]); PK=1.25 if sys.argv[1][0]=='L' else .9
 SR=44100; T=0; out=[]; tr=[]
 LEAD={'hook':.4,'year':.5,'end':.45}
 for n,(name,ph) in enumerate(S):

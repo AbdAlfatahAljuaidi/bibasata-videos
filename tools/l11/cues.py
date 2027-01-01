@@ -1,0 +1,4 @@
+import kit, sc
+m=dict(sport='g mar Am F C G',count2='g bsn C F G C',long='g kal C G Am F',hold='g bsn Dm G C Am',phone='g vib Am F C G',hook='g mar C G',game='g bsn C F G C',plan='g vib C G Am F',word='g clar Am F C G',six='e F C G C',womb='e C F G C',zoo='g mar C G Am F',myth='g bsn Am F C G',air='g kal Dm G C Am',cool='g vib F C G C',ice='g mar Am F C G',ice2='g kal C F G C',bored='g clar Am F C G',check='g bsn C F G C',why='s',mirror='g mar C G Am F',half='g vib Am F C G',kids='g kal C F G C',kids2='e F C G C',study='g clar C F G C',order='g bsn Am F C G',dog='g mar C F G C',but='e F C G C',feel='g vib C G Am F',angry='s',happy='g mar C G F C',laugh='g bsn C F G C',so='g kal Am F C G',sit='g vib F C G C',wall='g clar Am F C G',smile='g mar C F G C',stop='g bsn Am F C G',doc='e F C G C',recap='g vib C G F C',last='s',end='e F G C')
+m['class']='g clar C F G C'
+kit.score(m,[('hook',0,.62,False),('ice',2,.5,True),('dog',2,.3,True),('laugh',1,.45,True)],11)

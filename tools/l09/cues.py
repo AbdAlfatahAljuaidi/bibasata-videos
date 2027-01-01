@@ -1,0 +1,4 @@
+import kit, sc
+A=['Am F C G','C G Am F','F C G C','Dm G C Am']
+m=dict(hook='g mar C F',plan='g vib C G Am F',worm='s',common='g bsn Am F C G',who='g vib F C G C',half='g kal Am F C G',old='e Am F C G',story='g clar Am Dm E Am',friend='g bsn Dm G C Am',doors='g mar C G Am F',door1='g vib C F G C',door2='g kal F G C Am',door3='g mar Am F C G',door4='s',quiz='g clar C F G C',which='g bsn Am F C G',fast='g mar C G F C',easy='g kal C F G C',jumpy='g vib Am F C G',ads='g bsn C F G C',loop='g clar Am F C G',test='g mar C G Am F',tempo='g kal Dm G C Am',good='g vib F C G C',film='e C F G C',learn='g mar C G F C',sleep='e Am F C G',enough='g bsn C F G C',full='g vib C F G C',puzzle='g kal Am F C G',gum='g mar F C G C',mouth='g clar C F G C',dont='s',when='e F C G C',recap='g vib C G F C',end='e F G C')
+kit.score(m,[('hook',2,.05,False),('worm',0,.62,False),('common',2,.3,True),('jumpy',0,.62,False),('film',2,.6,True),('gum',2,.6,True),('full',0,.85,True)],9)
