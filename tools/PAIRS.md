@@ -17,4 +17,4 @@
 
 
 ## قاعدة من 1/1/2027
-الطويل 6-8 دقائق فقط. جاهز طويل: v09 v10 v11 v12. ملفات vNN-long.mp4 من v13 وطالع نسخ قديمة قصيرة: ممنوع رفعها قبل إعادة عملها. كل فيديو: نص LNN في scripts3.py، lNN/sc.py، lNN/cues.py، pv.sh، chain.sh lNN، ship.sh NN، long_meta.json.
+الطويل 6-8 دقائق فقط. جاهز طويل: v09-v15. ملفات vNN-long.mp4 من v16 وطالع نسخ قديمة قصيرة: ممنوع رفعها قبل إعادة عملها. كل فيديو: نص LNN في scripts3.py، lNN/sc.py، lNN/cues.py، pv.sh، chain.sh lNN، ship.sh NN، long_meta.json.
